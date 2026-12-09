@@ -21,23 +21,26 @@
 <main class="wrap policy">
 <article id="ja" lang="ja">
   <h1>OmniShot プライバシーポリシー</h1>
-  <p class="dates">制定日：2026年10月7日　改定日：2026年10月22日</p>
+  <p class="dates">制定日：2026年10月7日　改定日：2026年12月9日</p>
   <p>Opem Apps（以下「開発者」）は、Android アプリ「OmniShot」（以下「本アプリ」）における利用者の情報の取り扱いについて、以下のとおり定めます。</p>
 
   <h2>1. 取得する情報</h2>
   <p>本アプリは、利用者の氏名、メールアドレス、電話番号など、利用者を直接特定する情報を取得しません。</p>
-  <p>本アプリは、広告の表示と、本アプリの改善のための情報分析に、Google の次のサービスを使います。これらのサービスは、本アプリの利用中に次の情報を取得し、Google に送ります（通信は暗号化されます）。</p>
+  <p>本アプリは、広告の表示、本アプリの改善のための情報分析、広告を表示しなくする有料の機能の購入に、Google の次のサービスを使います。これらのサービスは、本アプリの利用中に次の情報を取得し、Google に送ります（通信は暗号化されます）。</p>
   <div class="table">
   <table>
     <thead><tr><th>サービス</th><th>取得する情報</th><th>目的</th></tr></thead>
     <tbody>
       <tr><td>Google AdMob（広告）</td><td>広告 ID、アプリのセット ID、IP アドレス（おおまかな位置の推定に使われます）、広告の表示や操作の記録、アプリの起動時間などの性能の情報、端末の種類や OS の版</td><td>広告の表示と配信、広告の効果の測定、不正の防止</td></tr>
-      <tr><td>Firebase Analytics（情報分析）</td><td>アプリのインスタンス ID、広告 ID、IP アドレスから推定するおおまかな地域、画面の表示と利用の記録、端末の種類や OS の版、本アプリが送る撮影の数値（下記）</td><td>本アプリの使われ方の把握と改善</td></tr>
+      <tr><td>Firebase Analytics（情報分析）</td><td>アプリのインスタンス ID、IP アドレスから推定するおおまかな地域、画面の表示と利用の記録、端末の種類や OS の版、本アプリが送る撮影と広告の数値（下記）、有料の機能を購入したときの記録（商品・価格・通貨。Google Play での購入を自動で記録します）。広告 ID は取得しません</td><td>本アプリの使われ方の把握と改善</td></tr>
       <tr><td>Firebase Crashlytics（クラッシュの報告）</td><td>本アプリが異常終了したときの記録（プログラムのどこで止まったか、そのときのアプリと端末の状態）、インストールごとの ID</td><td>不具合の発見と修正</td></tr>
+      <tr><td>Google Play の課金（購入）</td><td>購入の手続きに必要な情報（Google アカウント、支払いの情報など）。これらは Google Play が扱い、開発者はカード番号などの支払いの情報を受け取りません。開発者は Google Play から、注文番号・購入日・商品・価格などの注文の情報を受け取ります</td><td>有料の機能の購入、購入の確認と復元、返金などの対応</td></tr>
+      <tr><td>Google Play の評価の依頼（In-App Review）</td><td>評価やレビューを書く画面の表示に必要な情報。評価やレビューの内容は Google Play が扱い、本アプリを通じて開発者が受け取ることはありません</td><td>本アプリの中で評価をお願いするため</td></tr>
     </tbody>
   </table>
   </div>
-  <p>本アプリが Firebase Analytics に送る撮影の数値は、撮影の長さ（画像の高さと幅）、かかった時間、追従を見失った回数、抜けや読み込み中のまま確定した区間の数、撮影を終えた理由、保存の形式、スクロールの方法、処理の速さ、保存に失敗した段階、撮影を禁止しているアプリで撮影を始めたことです。撮影した画面の内容は含みません。</p>
+  <p>本アプリが Firebase Analytics に送る撮影の数値は、撮影の長さ（画像の高さと幅）、かかった時間、受け取ったコマの数、処理できなかったコマの数、追従を見失った回数、抜けや読み込み中のまま確定した区間の数、撮影を終えた理由、保存の形式、スクロールの方法、処理の速さ、固定された背景（壁紙）を見つけたかどうか、保存に失敗した段階、撮影を禁止しているアプリで撮影を始めたことです。撮影した画面の内容や、撮影したアプリの名前は含みません。また、起動時の広告について、表示できたかどうかと、待った時間を送ります。</p>
+  <p>本アプリは、有料の機能を購入したかどうかと、評価をお願いしたかどうか（そのために数える保存の回数を含みます）を、端末の中に記録します。これらは外部へ送りません。</p>
 
   <h2>2. 画面キャプチャの内容について</h2>
   <p>本アプリは、長いスクリーンショット、画面の一部の範囲の画像、連写の画像や GIF アニメを作るために、利用者が許可したときだけ画面をキャプチャします。キャプチャした内容は端末の中だけで処理し、作った画像や PDF は、利用者が選んだ保存先（端末内のフォルダなど）に保存します。キャプチャした内容や作った画像を、開発者や第三者（上記の Google のサービスを含む）へ送ることはありません。</p>
@@ -45,18 +48,20 @@
 
   <h2>3. 本アプリが使う権限とその目的</h2>
   <ul>
-    <li><strong>画面のキャプチャ</strong>：スクロールしながら画面を撮って 1 枚の画像につなぐ、画面の一部の範囲を撮る、連写するため。撮影を始めるたびに Android の確認画面が表示されます。</li>
+    <li><strong>画面のキャプチャ</strong>：スクロールしながら画面を撮って 1 枚の画像につなぐ、画面の一部の範囲を撮る、連写するため。撮影の準備を始めるたびに、Android の確認画面が表示されます。</li>
     <li><strong>他のアプリの上に表示</strong>：撮影中に操作パネル（撮影開始・停止などのボタン）を表示するため。</li>
     <li><strong>通知</strong>：撮影中であることや、撮影結果をお知らせするため。</li>
     <li><strong>振動</strong>：撮影中に、スクロールが速すぎて位置を見失ったときや、画像の読み込みが追いつかないとき、撮影を続けられるようになったときに、振動でお知らせするため。</li>
     <li><strong>端末の起動完了の受け取り</strong>：利用者が設定で有効にした場合に、端末の起動時に待機の通知を表示するため。</li>
     <li><strong>フォルダへのアクセス</strong>：利用者が「ほかのフォルダを選ぶ」で選んだフォルダに、画像を保存するため。また、ギャラリーの「入れ直す前の画像も並べる」で利用者が選んだフォルダから、本アプリで保存した画像を読み込んでギャラリーに並べるため（本アプリを入れ直すと、前に保存した画像は Android の決まりで読めなくなるため）。利用者が選んだフォルダ以外にはアクセスせず、読み込んだ画像を外部へ送ることはありません。</li>
-    <li><strong>インターネット・ネットワークの状態の確認</strong>：広告の表示と、情報分析・クラッシュの報告の送信のため。</li>
-    <li><strong>広告 ID</strong>：広告の表示と効果の測定、情報分析のため。</li>
+    <li><strong>インターネット・ネットワークの状態の確認</strong>：広告の表示と、情報分析・クラッシュの報告の送信、購入の確認のため。</li>
+    <li><strong>広告 ID</strong>：広告の表示と効果の測定、不正の防止のため（Google AdMob が使います。情報分析には使いません）。有料の機能を購入した場合は、広告を読み込まないため使いません。</li>
+    <li><strong>Google Play の課金</strong>：広告を表示しなくする有料の機能を購入し、購入を確認・復元するため。</li>
+    <li><strong>ステータスバーへの表示</strong>：Android 16 以降で、連写中の枚数をステータスバーに表示するため。</li>
   </ul>
 
   <h2>4. 第三者への提供と外部への送信</h2>
-  <p>本アプリは、上記 1. の情報を、広告の表示と情報分析のために Google LLC に送ります。Google による情報の取り扱いは、<a href="https://policies.google.com/privacy">Google のプライバシーポリシー</a>と「<a href="https://policies.google.com/technologies/partner-sites">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a>」をご覧ください。開発者は、これ以外の第三者に利用者の情報を提供しません。</p>
+  <p>本アプリは、上記 1. の情報を、広告の表示、情報分析、購入の手続きのために Google LLC に送ります。Google による情報の取り扱いは、<a href="https://policies.google.com/privacy">Google のプライバシーポリシー</a>と「<a href="https://policies.google.com/technologies/partner-sites">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a>」をご覧ください。開発者は、これ以外の第三者に利用者の情報を提供しません。</p>
 
   <h2>5. 利用者が選べること</h2>
   <ul>
@@ -70,7 +75,7 @@
   <p>開発者が受け取る情報は、氏名などの利用者を特定する情報と結びつかず、開発者には誰の情報かを見分けられないため、個別の削除のご依頼には応じられません。送られた情報は、上記 6. の期間が過ぎると自動で削除されます。</p>
 
   <h2>8. 子どもの利用</h2>
-  <p>本アプリは子どもを対象としたものではなく、子どもの個人情報を意図して取得することはありません。</p>
+  <p>本アプリは 18 歳以上の方を対象としています。18 歳未満の方の個人情報を意図して取得することはありません。</p>
 
   <h2>9. 本ポリシーの変更</h2>
   <p>本ポリシーの内容は、必要に応じて変更することがあります。変更した場合は、このページに掲載し、改定日を更新します。</p>
@@ -82,23 +87,26 @@
 
 <article id="en" lang="en">
   <h1>OmniShot Privacy Policy</h1>
-  <p class="dates">Effective date: October 7, 2026 (updated October 22, 2026)</p>
+  <p class="dates">Effective date: October 7, 2026 (updated December 9, 2026)</p>
   <p>Opem Apps ("the developer") explains below how the Android app "OmniShot" ("the app") handles your information.</p>
 
   <h2>1. Information we collect</h2>
   <p>The app does not collect information that directly identifies you, such as your name, email address, or phone number.</p>
-  <p>The app uses the following Google services to show ads and to analyze how the app is used so we can improve it. While you use the app, these services collect the information below and send it to Google (encrypted in transit).</p>
+  <p>The app uses the following Google services to show ads, to analyze how the app is used so we can improve it, and to sell the paid feature that removes ads. While you use the app, these services collect the information below and send it to Google (encrypted in transit).</p>
   <div class="table">
   <table>
     <thead><tr><th>Service</th><th>Information collected</th><th>Purpose</th></tr></thead>
     <tbody>
       <tr><td>Google AdMob (ads)</td><td>Advertising ID, app set ID, IP address (used to estimate general location), records of ad views and interactions, performance information such as app launch time, device model and OS version</td><td>Showing and delivering ads, measuring ad performance, preventing fraud</td></tr>
-      <tr><td>Firebase Analytics (analytics)</td><td>App instance ID, advertising ID, general region estimated from the IP address, screen views and usage records, device model and OS version, capture statistics sent by the app (see below)</td><td>Understanding and improving how the app is used</td></tr>
+      <tr><td>Firebase Analytics (analytics)</td><td>App instance ID, general region estimated from the IP address, screen views and usage records, device model and OS version, capture and ad statistics sent by the app (see below), records of purchases of the paid feature (product, price, and currency; purchases on Google Play are recorded automatically). It does not collect the advertising ID</td><td>Understanding and improving how the app is used</td></tr>
       <tr><td>Firebase Crashlytics (crash reports)</td><td>Records of app crashes (where the program stopped, the state of the app and device at that time), a per-installation ID</td><td>Finding and fixing bugs</td></tr>
+      <tr><td>Google Play Billing (purchases)</td><td>Information needed to complete a purchase (your Google account, payment information, and so on). Google Play handles this information, and the developer does not receive payment information such as card numbers. The developer receives order information from Google Play, such as the order number, purchase date, product, and price</td><td>Purchasing the paid feature, verifying and restoring purchases, handling refunds</td></tr>
+      <tr><td>Google Play In-App Review</td><td>Information needed to show the rating and review screen. Ratings and reviews are handled by Google Play; the developer does not receive them through the app</td><td>Asking for a rating within the app</td></tr>
     </tbody>
   </table>
   </div>
-  <p>The capture statistics the app sends to Firebase Analytics are: the size of the capture (image height and width), how long it took, how often tracking was lost, the number of gaps and of sections finalized while still loading, why the capture ended, the save format, the scrolling method, processing speed, the stage at which saving failed, and that a capture was started in an app that blocks screen capture. They do not include the contents of the captured screen.</p>
+  <p>The capture statistics the app sends to Firebase Analytics are: the size of the capture (image height and width), how long it took, the number of frames received, the number of frames that could not be processed, how often tracking was lost, the number of gaps and of sections finalized while still loading, why the capture ended, the save format, the scrolling method, processing speed, whether a fixed background (wallpaper) was found, the stage at which saving failed, and that a capture was started in an app that blocks screen capture. They do not include the contents of the captured screen or the name of the captured app. For the ad shown at startup, the app also sends whether it could be shown and how long the app waited.</p>
+  <p>The app stores on your device whether you have purchased the paid feature and whether it has already asked you for a rating (including the number of saves it counts for that). This information is not sent anywhere.</p>
 
   <h2>2. Screen capture content</h2>
   <p>To create long screenshots, images of a selected part of the screen, and burst images or GIF animations, the app captures the screen only when you allow it. The captured content is processed only on your device, and the images or PDFs it creates are saved to the location you choose (such as a folder on your device). The app never sends captured content or the images it creates to the developer or to any third party (including the Google services above).</p>
@@ -106,18 +114,20 @@
 
   <h2>3. Permissions the app uses and why</h2>
   <ul>
-    <li><strong>Screen capture</strong>: to capture the screen as you scroll and stitch it into a single image, to capture a selected part of the screen, and to take burst shots. Android asks for your confirmation each time you start capturing.</li>
+    <li><strong>Screen capture</strong>: to capture the screen as you scroll and stitch it into a single image, to capture a selected part of the screen, and to take burst shots. Android asks for your confirmation each time you get ready to capture.</li>
     <li><strong>Display over other apps</strong>: to show the control panel (buttons such as Start and Stop) while capturing.</li>
     <li><strong>Notifications</strong>: to show that a capture is in progress and to tell you the result.</li>
     <li><strong>Vibration</strong>: to let you know by vibration, while capturing, when the app loses track because you scrolled too fast, when images can't load in time, and when capturing can continue.</li>
     <li><strong>Receive boot completed</strong>: to show the standby notification when the device starts, if you turned this on in the settings.</li>
     <li><strong>Folder access</strong>: to save images to a folder you picked with "Choose another folder", and to read the images the app saved from a folder you picked with "Show captures from before reinstalling" in the gallery, so they appear in the gallery again (after reinstalling, Android no longer lets the app read the images it saved before). The app does not access any folder other than the one you picked, and never sends the images it reads to anyone.</li>
-    <li><strong>Internet and network state</strong>: to show ads and to send analytics and crash reports.</li>
-    <li><strong>Advertising ID</strong>: to show ads, measure their performance, and for analytics.</li>
+    <li><strong>Internet and network state</strong>: to show ads, to send analytics and crash reports, and to verify purchases.</li>
+    <li><strong>Advertising ID</strong>: used by Google AdMob to show ads, measure their performance, and prevent fraud (not used for analytics). If you have purchased the paid feature, the app does not load ads and does not use it.</li>
+    <li><strong>Google Play Billing</strong>: to purchase the paid feature that removes ads, and to verify and restore purchases.</li>
+    <li><strong>Status bar display</strong>: on Android 16 and later, to show the number of burst shots in the status bar.</li>
   </ul>
 
   <h2>4. Sharing with third parties and sending information outside the app</h2>
-  <p>The app sends the information in section 1 to Google LLC to show ads and for analytics. For how Google handles information, see the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and "<a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a>". The developer does not share your information with any other third party.</p>
+  <p>The app sends the information in section 1 to Google LLC to show ads, for analytics, and to process purchases. For how Google handles information, see the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and "<a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a>". The developer does not share your information with any other third party.</p>
 
   <h2>5. Your choices</h2>
   <ul>
@@ -131,7 +141,7 @@
   <p>The information the developer receives is not linked to your name or other information that identifies you, and the developer cannot tell whose information it is, so we cannot accept requests to delete an individual's data. Information that has been sent is deleted automatically after the periods in section 6.</p>
 
   <h2>8. Children</h2>
-  <p>The app is not directed at children and does not knowingly collect personal information from children.</p>
+  <p>The app is intended for people aged 18 and over. It does not knowingly collect personal information from anyone under 18.</p>
 
   <h2>9. Changes to this policy</h2>
   <p>We may update this policy when necessary. Any changes will be posted on this page with an updated date.</p>
