@@ -107,6 +107,9 @@ footer.site a { color: var(--sub); }
 
 /* アプリの画面の画像。横一列に並べ、左右のボタン・スワイプ・横スクロールで送る（押すと、ウィンドウに収めて大きく表示。前後の画像へ移れる） */
 .note { color: var(--sub); font-size: 14px; margin: -8px 0 16px; }
+/* 並びの下に置く注意書き：上と間を空け、「※」を頭に出して2行目からは字下げ */
+.features + .note { margin: 20px 0 0; }
+.note.kome { padding-left: 1.1em; text-indent: -1.1em; }
 .row { position: relative; }
 .gallery { display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain;
   padding: 4px 2px 14px; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }

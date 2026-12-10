@@ -8,13 +8,13 @@
 <meta name="description" content="有給の残りと失効をひと目で。付与・繰越・失効を自動で計算し、消える前に通知でお知らせする、有給休暇の管理アプリ。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/style.css?v=20261023">
+<link rel="stylesheet" href="../../assets/style.css?v=20261210">
 </head>
 <body>
 <header class="site">
   <div class="wrap">
     <a class="brand" href="../../"><img class="mark" src="../../assets/opem-mark.svg" alt="">Opem Apps</a>
-    <nav class="top"><a href="#features">特長</a><a href="#pro">Pro</a><a href="#changelog">更新履歴</a><a href="#support">サポート</a></nav>
+    <nav class="top"><a href="#screens">画面</a><a href="#features">特長</a><a href="#pro">Pro</a><a href="#faq">質問</a><a href="#changelog">更新履歴</a><a href="#support">サポート</a></nav>
   </div>
 </header>
 
@@ -23,36 +23,119 @@
     <img class="icon" src="../../assets/icon-yukyu.svg" alt="有給ノートのアイコン">
     <div>
       <h1>有給ノート</h1>
-      <p>有給の残りと失効をひと目で。消える前に、通知でお知らせします。</p>
-      <div class="btns" style="margin-top:12px"><a class="btn primary disabled" href="#">Google Play（公開準備中）</a></div>
+      <p>有給がいつ消えるか。年5日が足りているか。入社日と働き方を入れるだけで、ひと目で分かります。</p>
+      <div class="tags" style="margin-top:12px"><span class="tag">Android 8.0 以上</span><span class="tag">無料（広告あり）</span><span class="tag">Pro は買い切り</span><span class="tag">日本語・English</span></div>
+      <div class="btns"><a class="btn primary disabled" href="#">Google Play（公開準備中）</a></div>
     </div>
   </div>
 </div>
 
 <main class="wrap">
-  <section id="features">
-    <h2>特長</h2>
-    <div class="features">
-      <div class="feature"><h3>残りと失効がひと目で</h3><p>付与分ごとに、いつ消えるかを色とバーで表示します。入れてある予定を引いた日数もわかります。</p></div>
-      <div class="feature"><h3>付与・繰越・失効を自動で計算</h3><p>入社日と勤務の条件を入れるだけ。労働基準法 第39条をもとに計算し、週の日数が少ない人の比例付与にも対応します。</p></div>
-      <div class="feature"><h3>半日・時間単位も</h3><p>全日・午前半休・午後半休・時間休をカレンダーで登録。長押しでなぞれば、何日かをまとめて選べます。</p></div>
-      <div class="feature"><h3>年5日の取得もわかる</h3><p>会社が取らせる年5日の進み具合と期限、次の付与日を表示します。</p></div>
-      <div class="feature"><h3>消える前に通知</h3><p>失効しそうな分と年5日の期限を、予定の入っていない分だけお知らせします。</p></div>
-      <div class="feature"><h3>記録は端末の中だけ</h3><p>有給の記録は外に送りません。機種変更の前には、ファイル 1 つにバックアップを書き出せます。</p></div>
+  <section id="screens">
+    <h2>画面</h2>
+    <p class="note">横一列に並んでいます。左右のボタンやスワイプで送れます（端まで行くと、反対の端へ戻ります）。画像を押すと、ウィンドウに収めて大きく表示します（大きく表示した画面でも、左右のボタン・矢印キー・スワイプで次の画像へ移れます）。</p>
+    <div class="row">
+    <button class="btn-round prev" type="button" aria-label="前の画像へ送る"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <div class="gallery" tabindex="0" aria-label="画面の画像（横に送れます）">
+      <figure>
+        <button class="shot" type="button" data-full="../../assets/screens/yukyu-1.webp?v=20261210">
+          <img src="../../assets/screens/yukyu-1-thumb.webp?v=20261210" width="480" height="853" loading="lazy" alt="有給の残りと失効がひと目でわかる。付与分ごとに、いつ消えるかを色とバーで">
+        </button>
+        <figcaption>有給の残りと失効がひと目でわかる</figcaption>
+      </figure>
+      <figure>
+        <button class="shot" type="button" data-full="../../assets/screens/yukyu-2.webp?v=20261210">
+          <img src="../../assets/screens/yukyu-2-thumb.webp?v=20261210" width="480" height="853" loading="lazy" alt="消える前に予定を入れよう。失効しそうな日数と、次にすることを先に">
+        </button>
+        <figcaption>消える前に予定を入れよう</figcaption>
+      </figure>
+      <figure>
+        <button class="shot" type="button" data-full="../../assets/screens/yukyu-3.webp?v=20261210">
+          <img src="../../assets/screens/yukyu-3-thumb.webp?v=20261210" width="480" height="853" loading="lazy" alt="付与・繰越・失効を自動で計算。入社日と週の日数を入れるだけ。労働基準法 第39条をもとに、比例付与にも対応">
+        </button>
+        <figcaption>付与・繰越・失効を自動で計算</figcaption>
+      </figure>
+      <figure>
+        <button class="shot" type="button" data-full="../../assets/screens/yukyu-4.webp?v=20261210">
+          <img src="../../assets/screens/yukyu-4-thumb.webp?v=20261210" width="480" height="853" loading="lazy" alt="年5日の取得もひと目で。期限までの進み具合と、次の付与日">
+        </button>
+        <figcaption>年5日の取得もひと目で</figcaption>
+      </figure>
+      <figure>
+        <button class="shot" type="button" data-full="../../assets/screens/yukyu-5.webp?v=20261210">
+          <img src="../../assets/screens/yukyu-5-thumb.webp?v=20261210" width="480" height="853" loading="lazy" alt="半日・時間単位もカレンダーで登録。長押しでなぞれば、何日かをまとめて">
+        </button>
+        <figcaption>半日・時間単位もカレンダーで登録</figcaption>
+      </figure>
+      <figure>
+        <button class="shot" type="button" data-full="../../assets/screens/yukyu-6.webp?v=20261210">
+          <img src="../../assets/screens/yukyu-6-thumb.webp?v=20261210" width="480" height="853" loading="lazy" alt="消える前に通知でお知らせ。失効と年5日の期限。予定の入っていない分だけ">
+        </button>
+        <figcaption>消える前に通知でお知らせ</figcaption>
+      </figure>
+      <figure>
+        <button class="shot" type="button" data-full="../../assets/screens/yukyu-7.webp?v=20261210">
+          <img src="../../assets/screens/yukyu-7-thumb.webp?v=20261210" width="480" height="853" loading="lazy" alt="副業も勤務先ごとに（Pro）。会社ごとに、残りと失効を分けて数えます">
+        </button>
+        <figcaption>副業も勤務先ごとに（Pro）</figcaption>
+      </figure>
+      <figure>
+        <button class="shot" type="button" data-full="../../assets/screens/yukyu-8.webp?v=20261210">
+          <img src="../../assets/screens/yukyu-8-thumb.webp?v=20261210" width="480" height="853" loading="lazy" alt="ホーム画面にガジェット（Pro）。開かなくても、残りと次にすることが見える">
+        </button>
+        <figcaption>ホーム画面にガジェット（Pro）</figcaption>
+      </figure>
     </div>
-    <p class="note">計算は法律で決まった目安です。会社の決まり（就業規則）で日数が違うときは、付与の日数を手直しできます。根拠にした法令や通達は、アプリの「ルールと出典」で読めます。</p>
+    <button class="btn-round next" type="button" aria-label="次の画像へ送る"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+  </section>
+
+  <section id="features">
+    <h2>こんな困りごとはありませんか</h2>
+    <p class="note">有給休暇は、もらった日から 2 年で消えます。何日もらえるか、いつ消えるかは、入社日や週に働く日数で変わります。有給ノートは、その数え方を代わりに引き受けます。</p>
+    <div class="features">
+      <div class="feature"><h3>いつ消えるのか分からない</h3><p>ホームに、もらった分（付与分）ごとのカードが並び、それぞれいつ消えるかが分かります。90 日以内に消える分のうち、まだ予定を入れていない分があると、その量と消える日をホームに出します。</p></div>
+      <div class="feature"><h3>年5日、足りているか分からない</h3><p>10 日以上もらった年は、そのうち 5 日を会社が取らせる決まりです。何日取ったか、入れてある予定で届きそうか、期限はいつかを表示します。</p></div>
+      <div class="feature"><h3>何日もらえるのか、数えるのが大変</h3><p>入社日と、週に何日・1 日何時間働くかを入れるだけ。労働基準法 第39条をもとに、付与・繰越・失効を自動で数えます。週の日数が少なく、週 30 時間未満で働く人の「比例付与」（働く日数に合わせた日数）や、会社が付与の日をそろえている場合にも対応します。</p></div>
+      <div class="feature"><h3>半休や時間休が混ざって、残りが合わない</h3><p>全日・午前半休・午後半休・時間休を分けて記録します（時間休は、会社に制度があるときに設定でオンにします）。半休は 0.5 日、時間休は 1 日を何時間とするかに合わせて数えます。休む日はカレンダーで選び、長押ししてなぞれば何日かをまとめて選べます。</p></div>
+      <div class="feature"><h3>消える前に、まとめて休みを入れたい</h3><p>ホームに出た消えそうな分を押すと、使い切る日を選んだ登録の画面が開きます。始める日から日数で選んだり、今ある分を全部使う日を選んだりもできます。会社の休みの日と、もう休みを入れてある日は飛ばします（シフト制などで働く日が決まっていないときは、日は自分で選びます）。</p></div>
+      <div class="feature"><h3>辞める前に、残りを使い切りたい</h3><p>退職日を入れると、付与分ごとの期限に合わせて、残りを使い切る日を選びます。退職日に寄せるか、明日から詰めて休むかを選べて、最後に出社する日の見込みも分かります（シフト制などで働く日が決まっていないときは、日は自分で選びます）。</p></div>
+      <div class="feature"><h3>うっかり忘れてしまいそう</h3><p>消える前と、年5日の期限の前に、通知でお知らせします。はじめは 60 日前と 30 日前です。予定を入れていない分があるときや、予定を入れても 5 日に届かないときだけ知らせます。</p></div>
+      <div class="feature"><h3>この数え方で合っているか不安</h3><p>計算に使った決まりは、アプリの「ルールと出典」で読めます。決まりごとに、法令や厚生労働省などの公的な資料へのリンクがあります。会社の日数が違うときは、付与の日数を直せます。</p></div>
+      <div class="feature"><h3>記録を人に見られたくない</h3><p>アカウントの登録はいりません。有給の記録は端末の中に保存し、アプリが外へ送ることはありません（Android の自動バックアップをオンにしている場合は、Android が Google アカウントに控えを保存します）。機種変更のときは、ファイル 1 つにバックアップを書き出して、新しい端末で戻せます。</p></div>
+    </div>
+
+    <h2 style="margin-top:40px">ほかにもできること</h2>
+    <div class="features">
+      <div class="feature"><h3>月ごとのカレンダー</h3><p>取った日・予定・祝日・会社の休みを、月ごとに見られます。左右にスワイプして月をめくれます。</p></div>
+      <div class="feature"><h3>記録で数え方を確かめる</h3><p>1 年ごとに「繰越＋付与−取得＝残り」の式で見られます。アプリを使う前に使った分も、付与分ごとに入れられます。</p></div>
+      <div class="feature"><h3>会社の休みに合わせる</h3><p>土日などの休みの曜日、シフト制、祝日に休むかどうか、年末年始などの会社の休みを入れられます。</p></div>
+      <div class="feature"><h3>日本語と英語</h3><p>画面・通知・ガジェットを日本語と英語で使えます。端末の言語に合わせるか、設定の「言語・Language」で選べます。休暇のルールは、どちらでも日本の法律のままです。</p></div>
+    </div>
+    <p class="note kome">※ 計算は、法律で決まった最低の日数をもとにした目安です。会社の決まり（就業規則）で日数が違うときは、付与の日数を手直しできます。このアプリは個人の記録用です。</p>
   </section>
 
   <section id="pro">
     <h2>有給ノート Pro</h2>
-    <p>基本の機能はずっと無料です。Pro は 1 回の買い切りで、定期購入ではありません。</p>
+    <p>基本の機能はずっと無料です。無料のままでは、ホーム・カレンダー・記録・設定の画面の下に広告が出ます。Pro は 1 回の買い切りで、定期購入ではありません。</p>
     <div class="features">
       <div class="feature"><h3>広告を消す</h3><p>ホーム・カレンダー・記録・設定の画面の下の広告が出なくなります。</p></div>
-      <div class="feature"><h3>2 つ目からの勤務先</h3><p>副業などの会社ごとに、残りと失効を分けて数えます。</p></div>
+      <div class="feature"><h3>2 つ目からの勤務先</h3><p>副業などの会社ごとに、残りと失効を分けて数えます。1 つ目の勤務先は無料で使えます。</p></div>
       <div class="feature"><h3>ホーム画面のガジェット</h3><p>残りの日数・輪・付与分のカード・次にすること。</p></div>
       <div class="feature"><h3>残高カードの形</h3><p>輪のメーターや、内訳と次にすることの形を選べます。</p></div>
       <div class="feature"><h3>壁紙の色のテーマ</h3><p>Android 12 以降で、壁紙に合わせた色にできます。</p></div>
       <div class="feature"><h3>通知の日数を自由に</h3><p>失効や年5日の期限の何日前に知らせるかを決められます。</p></div>
+    </div>
+    <p class="note">残りと失効の計算、記録、年5日、通知、ルールと出典、バックアップは、これからも無料で使えます。</p>
+  </section>
+
+  <section id="faq">
+    <h2>よくある質問</h2>
+    <div class="features">
+      <div class="feature"><h3>会社の日数と違うときは？</h3><p>計算は、法律で決まった最低の日数をもとにしています。法律より多く付与する会社もあります。「記録」で付与分を押すと、会社の日数に合わせて直せます。どの付与分から使うか、半日・時間単位、基準日の統一も、設定で会社の決まりに合わせられます。</p></div>
+      <div class="feature"><h3>アプリを入れる前に取った休みは？</h3><p>「記録」で付与分を押すと、アプリを使う前に使った日数（時間休をオンにしているときは時間も）を入れられます。</p></div>
+      <div class="feature"><h3>機種を変えるときは？</h3><p>設定の「バックアップを書き出す」で 1 つのファイルに保存し、新しい端末で「バックアップから戻す」を使うと戻せます。このファイルは暗号化されていないので、保存先に気をつけてください。</p></div>
+      <div class="feature"><h3>副業先の有給も数えられますか？</h3><p>年休は会社ごとに別々に付与されるので、勤務先ごとに分けて数えます。2 つ目からの勤務先は Pro の機能です。</p></div>
     </div>
   </section>
 
@@ -66,7 +149,7 @@
 
   <section id="support">
     <h2>サポート</h2>
-    <p>計算が合わないときや、ご要望は <a href="mailto:opem.apps@gmail.com">opem.apps@gmail.com</a> までお知らせください。</p>
+    <p>計算が合わないときや、ご要望は <a href="mailto:opem.apps@gmail.com">opem.apps@gmail.com</a> までお知らせください。計算のことは、勤務先の条件（入社日や週の日数など）を書き添えていただけると助かります。</p>
     <div class="btns"><a class="btn" href="privacy.html">プライバシーポリシー</a><a class="btn" href="../../tokushoho.html">特定商取引法に基づく表記</a></div>
   </section>
 </main>
@@ -77,5 +160,139 @@
     © 2026 Opem Apps
   </div>
 </footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="画像の拡大表示" hidden>
+  <figure class="stage">
+    <img alt="">
+    <figcaption aria-live="polite"><span class="count"></span><span class="cap"></span></figcaption>
+  </figure>
+  <button class="btn-round prev" type="button" aria-label="前の画像"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <button class="btn-round next" type="button" aria-label="次の画像"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <button class="btn-round close" type="button" aria-label="閉じる"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button>
+</div>
+<script>
+// 画面の画像の横一列: 左右のボタンで、見えている枚数ぶん送る。ボタンはいつも両方出し、端まで来たら反対の端へ回る
+(function () {
+  var row = document.querySelector('.row');
+  if (!row) return;
+  var list = row.querySelector('.gallery');
+  var prev = row.querySelector('.prev');
+  var next = row.querySelector('.next');
+  var calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function step() {
+    var fig = list.querySelector('figure');
+    var gap = parseFloat(getComputedStyle(list).columnGap) || 0;
+    var one = fig.getBoundingClientRect().width + gap;
+    return Math.max(1, Math.floor((list.clientWidth + gap) / one)) * one;
+  }
+  function go(dir) {
+    var max = list.scrollWidth - list.clientWidth;
+    var behavior = calm.matches ? 'auto' : 'smooth';
+    if (dir > 0 && list.scrollLeft >= max - 2) list.scrollTo({ left: 0, behavior: behavior });
+    else if (dir < 0 && list.scrollLeft <= 2) list.scrollTo({ left: max, behavior: behavior });
+    else list.scrollBy({ left: dir * step(), behavior: behavior });
+  }
+  prev.addEventListener('click', function () { go(-1); });
+  next.addEventListener('click', function () { go(1); });
+})();
+
+// 画面の画像を押すと、ウィンドウに収めて大きく表示する。‹ ›・矢印キー・横のスワイプで前後の画像へ（端まで行くと反対の端へ）。
+// ×・背景・Esc で閉じる。先に一覧の縮小版を出し、大きい画像が届いたら差し替える
+(function () {
+  var box = document.getElementById('lightbox');
+  var stage = box.querySelector('.stage');
+  var img = box.querySelector('img');
+  var count = box.querySelector('.count');
+  var cap = box.querySelector('.cap');
+  var prevBtn = box.querySelector('.prev');
+  var nextBtn = box.querySelector('.next');
+  var closeBtn = box.querySelector('.close');
+  var shots = [].slice.call(document.querySelectorAll('.shot'));
+  var items = shots.map(function (btn) {
+    var thumb = btn.querySelector('img');
+    var fig = btn.closest('figure');
+    var fc = fig && fig.querySelector('figcaption');
+    return { full: btn.getAttribute('data-full'), thumb: thumb, alt: thumb.alt, cap: fc ? fc.textContent : '' };
+  });
+  var current = -1;
+  var opener = null;
+  var loaded = {};
+
+  function preload(i) {
+    var src = items[i].full;
+    if (loaded[src]) return;
+    var pre = new Image();
+    pre.onload = function () {
+      loaded[src] = true;
+      if (current === i) img.src = src;
+    };
+    pre.src = src;
+  }
+  function show(i) {
+    var n = items.length;
+    current = (i + n) % n;
+    var it = items[current];
+    // 大きい画像がまだなら縮小版を先に出す（同じ縦横比なので大きさは変わらない）
+    img.src = loaded[it.full] ? it.full : (it.thumb.currentSrc || it.thumb.src);
+    img.alt = it.alt;
+    count.textContent = (current + 1) + ' / ' + n;
+    cap.textContent = it.cap;
+    preload(current);
+    preload((current + 1) % n);
+    preload((current - 1 + n) % n);
+  }
+  function open(i) {
+    opener = shots[i];
+    box.hidden = false;
+    document.documentElement.classList.add('noscroll');
+    show(i);
+    nextBtn.focus();
+  }
+  function close() {
+    box.hidden = true;
+    current = -1;
+    img.removeAttribute('src');
+    document.documentElement.classList.remove('noscroll');
+    if (opener) opener.focus();
+  }
+  shots.forEach(function (btn, i) {
+    btn.addEventListener('click', function () { open(i); });
+  });
+  prevBtn.addEventListener('click', function () { show(current - 1); });
+  nextBtn.addEventListener('click', function () { show(current + 1); });
+  closeBtn.addEventListener('click', close);
+  box.addEventListener('click', function (e) {
+    if (e.target === box || e.target === stage) close();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (box.hidden) return;
+    if (e.key === 'Escape') close();
+    else if (e.key === 'ArrowRight') { e.preventDefault(); show(current + 1); }
+    else if (e.key === 'ArrowLeft') { e.preventDefault(); show(current - 1); }
+    else if (e.key === 'Tab') {
+      // 開いている間は、フォーカスを 3 つのボタンの中で回す
+      var order = [prevBtn, nextBtn, closeBtn];
+      var k = order.indexOf(document.activeElement);
+      e.preventDefault();
+      order[(k + (e.shiftKey ? order.length - 1 : 1) + order.length) % order.length].focus();
+    }
+  });
+  // スマホ: 横にはじくと前後の画像へ
+  var sx = 0, sy = 0, touching = false;
+  box.addEventListener('touchstart', function (e) {
+    if (e.touches.length !== 1) { touching = false; return; }
+    touching = true;
+    sx = e.touches[0].clientX;
+    sy = e.touches[0].clientY;
+  }, { passive: true });
+  box.addEventListener('touchend', function (e) {
+    if (!touching) return;
+    touching = false;
+    var dx = e.changedTouches[0].clientX - sx;
+    var dy = e.changedTouches[0].clientY - sy;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) show(current + (dx < 0 ? 1 : -1));
+  });
+})();
+</script>
 </body>
 </html>
