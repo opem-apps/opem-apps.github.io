@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+  <!-- 有給ノートのアイコン。アプリの ic_launcher_background / foreground と同じ形 -->
+  <defs>
+    <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="108" y2="108">
+      <stop offset="0" stop-color="#2F57D0"/>
+      <stop offset="1" stop-color="#6B3FC4"/>
+    </linearGradient>
+  </defs>
+  <rect width="108" height="108" rx="24" fill="url(#bg)"/>
+  <path fill="#FFFFFF" d="M39,35h30a6,6 0 0 1 6,6v30a6,6 0 0 1-6,6h-30a6,6 0 0 1-6-6v-30a6,6 0 0 1 6-6z"/>
+  <path fill="#FFB467" d="M33,41a6,6 0 0 1 6-6h30a6,6 0 0 1 6,6v6h-42z"/>
+  <path fill="none" stroke="#4A47C9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M44,62l7,7l13.5-13.5"/>
+  <path fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" d="M45,29v9M63,29v9"/>
+</svg>
